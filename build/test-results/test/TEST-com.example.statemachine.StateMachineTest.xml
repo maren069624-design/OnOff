@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.statemachine.StateMachineTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-13T23:30:26" hostname="DESKTOP-IC4UGL5" time="0.045">
+  <properties/>
+  <testcase name="shouldToggleStateOnPress()" classname="com.example.statemachine.StateMachineTest" time="0.036"/>
+  <testcase name="shouldStartInS1WhenNoStateFileExists()" classname="com.example.statemachine.StateMachineTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
